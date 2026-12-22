@@ -1,0 +1,13 @@
+/* Only what site.css doesn't have. */
+.jobs { list-style: none; margin: 2.5rem 0 0; padding: 0; }
+.job { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0.5rem 3rem; padding: 2.25rem 0; border-top: 1px solid #b4c7df; }
+.job h3 { margin: 0 0 0.25rem; }
+.when { font-family: var(--sans); color: var(--sky-deep); font-size: 1.05rem; margin: 0; }
+.role { font-family: var(--sans); color: var(--stone); font-size: 1.1rem; }
+.job-body { max-width: var(--measure); }
+.job .findings { margin-bottom: 0; }
+.job .links { margin-bottom: 0; }
+.also { max-width: var(--measure); }
+@media (max-width: 48rem) { .job { grid-template-columns: minmax(0, 1fr); } }
+/* The menu wraps to two rows on phones, so let the header scroll away there. */
+@media (max-width: 48rem) { .masthead { position: static; } section[id] { scroll-margin-top: 0; } }
